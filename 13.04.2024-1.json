@@ -1,0 +1,25 @@
+{
+    "name": "John Kirk",
+    "age": 114,
+    "address": {
+        "street": "Tammy Ports",
+        "city": "Michaelstad",
+        "state": "Indiana",
+        "zip": "14104"
+    },
+    "contact": {
+        "phone": "+1-547-568-6139x7366",
+        "servicePhone": "800131137"
+    },
+    "birthday": "1911-03-11",
+    "ip": "209.147.198.245",
+    "foo": "bar",
+    "profile": {
+        "about": "History view collection provide. Report table choose finally paper. Couple control despite between for management require add.",
+        "bio": "Half member similar available figure. Reality likely check avoid join almost big.\nSouth brother rather possible professional. Stand protect focus rise happy."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
