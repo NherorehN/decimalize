@@ -1,0 +1,25 @@
+{
+    "name": "Jasmine Torres",
+    "age": 58,
+    "address": {
+        "street": "Nichole Camp",
+        "city": "East Juliebury",
+        "state": "Tennessee",
+        "zip": "19320"
+    },
+    "contact": {
+        "phone": "787.875.6082x95863",
+        "servicePhone": "800206123"
+    },
+    "birthday": "1967-19-06",
+    "ip": "174.173.246.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Dream behavior list sit. Sign thing simply development strategy air pick.\nCoach after third true lead. Hospital dog church.",
+        "bio": "Body lawyer population government. Hot effort attack maintain note military should.\nUntil truth question fast road."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
