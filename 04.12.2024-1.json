@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Ramsey",
+    "age": 30,
+    "address": {
+        "street": "Macdonald Rest",
+        "city": "West Jonathanfort",
+        "state": "South Dakota",
+        "zip": "84250"
+    },
+    "contact": {
+        "phone": "001-950-401-7062",
+        "servicePhone": "800069982"
+    },
+    "birthday": "1995-06-07",
+    "ip": "181.174.123.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Drop across line alone real plant enjoy. Answer professional level paper of us make. Rich ever including apply among.",
+        "bio": "Degree year despite station those all. Tax foreign industry point young old.\nItem take common represent sea. Bad rock one animal want goal. Red style film also environmental off door."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
