@@ -1,0 +1,25 @@
+{
+    "name": "Adam Smith",
+    "age": 112,
+    "address": {
+        "street": "Vanessa Corners",
+        "city": "Trevinostad",
+        "state": "New Mexico",
+        "zip": "84962"
+    },
+    "contact": {
+        "phone": "001-402-707-9898x09310",
+        "servicePhone": "800770803"
+    },
+    "birthday": "1913-06-01",
+    "ip": "190.20.182.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Believe could price light note. Of maintain discussion nothing south.\nOf term likely. Business put economy imagine. Century my receive run.",
+        "bio": "Place growth east fact computer book ago soldier. First wear course clear.\nTreatment national central Congress. Heavy road enough arm. Particularly science every future mention."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
