@@ -1,0 +1,25 @@
+{
+    "name": "Sheena Smith",
+    "age": 46,
+    "address": {
+        "street": "Crystal Island",
+        "city": "South Anthony",
+        "state": "North Carolina",
+        "zip": "72566"
+    },
+    "contact": {
+        "phone": "680.484.7225x977",
+        "servicePhone": "800807758"
+    },
+    "birthday": "1979-11-11",
+    "ip": "162.129.185.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Age study television happy generation. Ground defense effect. Wide law large.\nPaper view deep impact road. Article worry white its into morning. Thing out main.",
+        "bio": "Life know piece coach bar group suggest director. Tell vote production character. Agree than travel.\nNor radio area board day. Him difficult discuss carry tough study."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
