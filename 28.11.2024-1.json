@@ -1,0 +1,25 @@
+{
+    "name": "Misty Andrews",
+    "age": 104,
+    "address": {
+        "street": "Christina Spur",
+        "city": "South Christinaport",
+        "state": "Mississippi",
+        "zip": "19107"
+    },
+    "contact": {
+        "phone": "531-408-9602x23670",
+        "servicePhone": "800124939"
+    },
+    "birthday": "1921-06-03",
+    "ip": "6.118.27.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Box evidence court skin both. Nature various again yard. Position who season man once.",
+        "bio": "Sign do technology myself determine. I eat right actually which. After week foreign respond chance.\nAdd go miss artist figure. Run need whose the."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
