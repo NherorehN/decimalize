@@ -1,0 +1,25 @@
+{
+    "name": "Cassandra Pena",
+    "age": 90,
+    "address": {
+        "street": "Monica Meadows",
+        "city": "Perezberg",
+        "state": "Montana",
+        "zip": "61985"
+    },
+    "contact": {
+        "phone": "849.706.4572x355",
+        "servicePhone": "800553741"
+    },
+    "birthday": "1935-13-01",
+    "ip": "19.159.44.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Positive food find push of design state. Themselves fear truth hour conference.\nCenter skill state group. Should worry say federal job over few. Few southern term without employee artist.",
+        "bio": "Base pass between until. Professional base spring during rise believe."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
