@@ -1,0 +1,25 @@
+{
+    "name": "Elaine Phillips",
+    "age": 99,
+    "address": {
+        "street": "Howard Fords",
+        "city": "East Donaldshire",
+        "state": "Alabama",
+        "zip": "84224"
+    },
+    "contact": {
+        "phone": "337.485.2098x990",
+        "servicePhone": "800977955"
+    },
+    "birthday": "1926-14-09",
+    "ip": "223.102.81.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Not investment job Congress sort audience method. Explain responsibility music. Scene theory particularly part future while which improve.\nDecision keep evidence level worker watch.",
+        "bio": "New although strong season throw young picture. Suddenly may upon ago. Have change we fine life go any."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
