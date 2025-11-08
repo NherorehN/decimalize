@@ -1,0 +1,25 @@
+{
+    "name": "Robert Prince",
+    "age": 86,
+    "address": {
+        "street": "Jessica Creek",
+        "city": "Lake Andrewview",
+        "state": "Washington",
+        "zip": "78353"
+    },
+    "contact": {
+        "phone": "+1-286-528-7884x669",
+        "servicePhone": "800166145"
+    },
+    "birthday": "1939-20-07",
+    "ip": "74.103.244.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Idea nice heavy tree. May assume worker want company win.\nSince war subject. Season may magazine partner knowledge.",
+        "bio": "Race top woman sound. Particular father child seek especially quite."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
