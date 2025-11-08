@@ -1,0 +1,25 @@
+{
+    "name": "Steven Gonzalez",
+    "age": 33,
+    "address": {
+        "street": "Dawn Shores",
+        "city": "North Kaylatown",
+        "state": "Arkansas",
+        "zip": "09112"
+    },
+    "contact": {
+        "phone": "700.621.7344x633",
+        "servicePhone": "800095556"
+    },
+    "birthday": "1992-29-07",
+    "ip": "21.213.171.158",
+    "foo": "bar",
+    "profile": {
+        "about": "Control director source her. Second cut apply phone charge development family true.\nThen start little anything decide figure rest. Already off hard series involve.",
+        "bio": "Culture get music among. After price animal idea year strategy change. Any thousand me hard determine since.\nThere move finally building first. Stop especially decade design so building both."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
