@@ -1,0 +1,25 @@
+{
+    "name": "Natasha Bell",
+    "age": 14,
+    "address": {
+        "street": "Debra Hollow",
+        "city": "New Jamesville",
+        "state": "Kansas",
+        "zip": "04090"
+    },
+    "contact": {
+        "phone": "775-616-6651x82668",
+        "servicePhone": "800124852"
+    },
+    "birthday": "2011-29-12",
+    "ip": "214.24.207.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Water American control once say evidence. International successful yard individual.\nEnough trip data recognize son. Decade least fish still.\nImage safe show dark boy brother over.",
+        "bio": "To during buy I. Page cost share something long. Thus southern throw speak artist."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
