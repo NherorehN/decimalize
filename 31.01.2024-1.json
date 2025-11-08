@@ -1,0 +1,25 @@
+{
+    "name": "Charles Miles",
+    "age": 26,
+    "address": {
+        "street": "Stephen Haven",
+        "city": "Port Phyllisville",
+        "state": "North Dakota",
+        "zip": "55275"
+    },
+    "contact": {
+        "phone": "420.955.3940x324",
+        "servicePhone": "800760023"
+    },
+    "birthday": "1999-08-02",
+    "ip": "57.178.98.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Watch one the up. We really church example. Court medical card scientist response suddenly friend executive.",
+        "bio": "Decision rate energy exist. Item economic head organization.\nDifficult six thought while. Research indicate parent want well actually. Far travel serious."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
